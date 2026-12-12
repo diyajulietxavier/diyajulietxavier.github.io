@@ -1,0 +1,23 @@
+.root {
+  margin-bottom: var(--space-4);
+}
+
+.root:last-child {
+  margin-bottom: 0;
+}
+
+.strong {
+  color: var(--color-heading);
+  font-weight: 500;
+}
+
+.link {
+  color: var(--color-heading);
+  font-weight: 500;
+  transition: color var(--duration) var(--ease);
+}
+
+.link:hover,
+.link:focus-visible {
+  color: var(--color-accent);
+}
