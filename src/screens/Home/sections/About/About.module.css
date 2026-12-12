@@ -1,0 +1,51 @@
+.root {
+  scroll-margin-top: var(--space-6);
+}
+
+.headingBar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin-bottom: var(--space-4);
+  padding: var(--space-4) 0;
+  background: var(--color-bg);
+}
+
+.heading {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.lead {
+  margin-bottom: var(--space-4);
+  color: var(--color-heading);
+  font-size: var(--text-lg);
+  font-weight: 500;
+}
+
+.closing {
+  margin-top: var(--space-5);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+@media (min-width: 64rem) {
+  .headingBar {
+    position: static;
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+
+  .heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
