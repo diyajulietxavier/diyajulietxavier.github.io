@@ -1,0 +1,23 @@
+.root {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.item {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--color-text);
+  transition: color var(--duration) var(--ease);
+}
+
+.item svg {
+  width: 100%;
+  height: 100%;
+}
+
+a.item:hover,
+a.item:focus-visible {
+  color: var(--color-heading);
+}

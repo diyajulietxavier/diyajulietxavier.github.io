@@ -1,0 +1,14 @@
+.more {
+  margin-top: var(--space-7);
+}
+
+.moreLink {
+  color: var(--color-heading);
+  font-weight: 600;
+  transition: color var(--duration) var(--ease);
+}
+
+a.moreLink:hover,
+a.moreLink:focus-visible {
+  color: var(--color-accent);
+}

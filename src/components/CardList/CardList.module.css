@@ -1,0 +1,15 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.root > li {
+  transition: opacity var(--duration) var(--ease);
+}
+
+@media (min-width: 64rem) {
+  .root:hover > li:not(:hover) {
+    opacity: 0.5;
+  }
+}

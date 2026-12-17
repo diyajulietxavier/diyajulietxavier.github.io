@@ -9,6 +9,12 @@
   --color-rule: #94a3b8;
   --color-rule-active: #0f172a;
   --color-selection: rgba(13, 148, 136, 0.25);
+  --color-bg-translucent: rgba(248, 250, 252, 0.75);
+  --color-surface-hover: rgba(226, 232, 240, 0.5);
+  --color-surface-edge: rgba(15, 23, 42, 0.06);
+  --color-tag-bg: rgba(13, 148, 136, 0.1);
+  --color-media-bg: #e2e8f0;
+  --color-media-border: rgba(15, 23, 42, 0.1);
 
   /* Space */
   --space-1: 0.25rem;
@@ -24,13 +30,15 @@
   /* Type */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
     Helvetica, Arial, sans-serif;
-  --text-sm: 0.8125rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
   --text-xl: 1.25rem;
   --text-2xl: 1.75rem;
   --text-3xl: 2.75rem;
   --leading-tight: 1.1;
+  --leading-snug: 1.375;
   --leading-normal: 1.5;
   --leading-relaxed: 1.65;
   --tracking-wide: 0.1em;
@@ -44,6 +52,13 @@
 
   /* Layout */
   --layout-max: 1152px;
+  --page-gutter: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --page-gutter: var(--space-7);
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -57,5 +72,11 @@
     --color-rule: #475569;
     --color-rule-active: #e2e8f0;
     --color-selection: rgba(45, 212, 191, 0.22);
+    --color-bg-translucent: rgba(15, 23, 42, 0.75);
+    --color-surface-hover: rgba(30, 41, 59, 0.5);
+    --color-surface-edge: rgba(148, 163, 184, 0.1);
+    --color-tag-bg: rgba(45, 212, 191, 0.1);
+    --color-media-bg: #1e293b;
+    --color-media-border: rgba(226, 232, 240, 0.1);
   }
 }
